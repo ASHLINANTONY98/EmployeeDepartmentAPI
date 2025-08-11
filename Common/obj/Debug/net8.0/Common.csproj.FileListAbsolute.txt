@@ -1,0 +1,12 @@
+D:\rounds\round1\Common\bin\Debug\net8.0\Common.deps.json
+D:\rounds\round1\Common\bin\Debug\net8.0\Common.dll
+D:\rounds\round1\Common\bin\Debug\net8.0\Common.pdb
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.csproj.AssemblyReference.cache
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.dll
+D:\rounds\round1\Common\obj\Debug\net8.0\refint\Common.dll
+D:\rounds\round1\Common\obj\Debug\net8.0\Common.pdb
+D:\rounds\round1\Common\obj\Debug\net8.0\ref\Common.dll

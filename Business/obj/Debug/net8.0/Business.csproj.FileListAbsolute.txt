@@ -1,0 +1,17 @@
+D:\rounds\round1\Business\bin\Debug\net8.0\Business.deps.json
+D:\rounds\round1\Business\bin\Debug\net8.0\Business.dll
+D:\rounds\round1\Business\bin\Debug\net8.0\Business.pdb
+D:\rounds\round1\Business\bin\Debug\net8.0\Common.dll
+D:\rounds\round1\Business\bin\Debug\net8.0\DataAccess.dll
+D:\rounds\round1\Business\bin\Debug\net8.0\Common.pdb
+D:\rounds\round1\Business\bin\Debug\net8.0\DataAccess.pdb
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.csproj.AssemblyReference.cache
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.AssemblyInfoInputs.cache
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.AssemblyInfo.cs
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.csproj.CoreCompileInputs.cache
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.csproj.Up2Date
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.dll
+D:\rounds\round1\Business\obj\Debug\net8.0\refint\Business.dll
+D:\rounds\round1\Business\obj\Debug\net8.0\Business.pdb
+D:\rounds\round1\Business\obj\Debug\net8.0\ref\Business.dll
